@@ -1,0 +1,264 @@
+fileFormatVersion: 2
+guid: e54cff3d1d6b0ef4e80a8a2fabb44dd2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2297914068798537521
+    second: UpLeft Hold BottomCap Active (res 384x64) 6x1_0
+  - first:
+      213: -3325133743229693147
+    second: UpLeft Hold BottomCap Active (res 384x64) 6x1_1
+  - first:
+      213: -514073877825628808
+    second: UpLeft Hold BottomCap Active (res 384x64) 6x1_2
+  - first:
+      213: 9102375974009394748
+    second: UpLeft Hold BottomCap Active (res 384x64) 6x1_3
+  - first:
+      213: 4680977608545770379
+    second: UpLeft Hold BottomCap Active (res 384x64) 6x1_4
+  - first:
+      213: -712970437700916493
+    second: UpLeft Hold BottomCap Active (res 384x64) 6x1_5
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UpLeft Hold BottomCap Active (res 384x64) 6x1_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 9
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13ffb13bba4d3ef10800000000000000
+      internalID: 2297914068798537521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpLeft Hold BottomCap Active (res 384x64) 6x1_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 9
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52311245a70cad1d0800000000000000
+      internalID: -3325133743229693147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpLeft Hold BottomCap Active (res 384x64) 6x1_2
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 9
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87555e32884add8f0800000000000000
+      internalID: -514073877825628808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpLeft Hold BottomCap Active (res 384x64) 6x1_3
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 9
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3651eec8b2225e70800000000000000
+      internalID: 9102375974009394748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpLeft Hold BottomCap Active (res 384x64) 6x1_4
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 9
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8b9de6855c26f040800000000000000
+      internalID: 4680977608545770379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UpLeft Hold BottomCap Active (res 384x64) 6x1_5
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 9
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fa6b751a250b16f0800000000000000
+      internalID: -712970437700916493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 1c1ad9d2efc8a5644b6b7fb43fba1768
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      UpLeft Hold BottomCap Active (res 384x64) 6x1_0: 2297914068798537521
+      UpLeft Hold BottomCap Active (res 384x64) 6x1_1: -3325133743229693147
+      UpLeft Hold BottomCap Active (res 384x64) 6x1_2: -514073877825628808
+      UpLeft Hold BottomCap Active (res 384x64) 6x1_3: 9102375974009394748
+      UpLeft Hold BottomCap Active (res 384x64) 6x1_4: 4680977608545770379
+      UpLeft Hold BottomCap Active (res 384x64) 6x1_5: -712970437700916493
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2825264555533819619
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5326495959970778476}
+  - component: {fileID: 5367449358807970346}
+  - component: {fileID: 7549452545028070542}
+  - component: {fileID: 7590953712059459533}
+  - component: {fileID: 1172249788584490482}
+  - component: {fileID: 8746446078873114768}
+  m_Layer: 5
+  m_Name: HoldBarObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &5326495959970778476
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2825264555533819619}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -1341.5, y: -527}
+  m_SizeDelta: {x: 125, y: 345.9172}
+  m_Pivot: {x: 0, y: 0}
+--- !u!222 &5367449358807970346
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2825264555533819619}
+  m_CullTransparentMesh: 0
+--- !u!114 &7549452545028070542
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2825264555533819619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: a1baf5fe706efd64fb88c5755201bc5b, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &7590953712059459533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2825264555533819619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1f0cb5b4dfda7447a972f1a0a1fba95, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1172249788584490482
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2825264555533819619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84942b7abb6ae6941b6a143c89dc785f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  time: 0
+  clicked: 0
+  inQueue: 0
+  chainedNotes: []
+  bars: []
+  noteColor: {r: 1, g: 1, b: 1, a: 0}
+  isInitialized: 0
+--- !u!114 &8746446078873114768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2825264555533819619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb6bb5ccfa29c5140bd5e08b4a3e6f03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spritesDL:
+  - {fileID: 21300000, guid: a1baf5fe706efd64fb88c5755201bc5b, type: 3}
+  spritesUL:
+  - {fileID: 21300000, guid: 9490726de0416f34baaea1543611cab1, type: 3}
+  spritesC:
+  - {fileID: 21300000, guid: ccc27d1ee890c084e9a539f148a53ab2, type: 3}
+  spritesUR:
+  - {fileID: 21300000, guid: 2a77a2e7351f0444683ce241b96e9691, type: 3}
+  spritesDR:
+  - {fileID: 21300000, guid: f515e6318ee52f244825805c0dd76fb7, type: 3}
+  frameRate: 2

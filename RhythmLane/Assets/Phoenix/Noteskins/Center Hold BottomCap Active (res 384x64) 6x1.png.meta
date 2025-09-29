@@ -1,0 +1,264 @@
+fileFormatVersion: 2
+guid: 5c6a51a3cacb28d40b0159e3d01d911e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1711704191871559743
+    second: Center Hold BottomCap Active (res 384x64) 6x1_0
+  - first:
+      213: 539536754499426454
+    second: Center Hold BottomCap Active (res 384x64) 6x1_1
+  - first:
+      213: -7074035149538343814
+    second: Center Hold BottomCap Active (res 384x64) 6x1_2
+  - first:
+      213: 4647050394326398785
+    second: Center Hold BottomCap Active (res 384x64) 6x1_3
+  - first:
+      213: -4560202554736264464
+    second: Center Hold BottomCap Active (res 384x64) 6x1_4
+  - first:
+      213: -5210731945879162348
+    second: Center Hold BottomCap Active (res 384x64) 6x1_5
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Center Hold BottomCap Active (res 384x64) 6x1_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 10
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c7d2f24b1ece38e0800000000000000
+      internalID: -1711704191871559743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Center Hold BottomCap Active (res 384x64) 6x1_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 10
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6989433d1d1dc7700800000000000000
+      internalID: 539536754499426454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Center Hold BottomCap Active (res 384x64) 6x1_2
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 10
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a74c327e28af3dd90800000000000000
+      internalID: -7074035149538343814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Center Hold BottomCap Active (res 384x64) 6x1_3
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 10
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 147f92766b3ad7040800000000000000
+      internalID: 4647050394326398785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Center Hold BottomCap Active (res 384x64) 6x1_4
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 10
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fabd1dffe7e6b0c0800000000000000
+      internalID: -4560202554736264464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Center Hold BottomCap Active (res 384x64) 6x1_5
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 10
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 412b71227e2cfa7b0800000000000000
+      internalID: -5210731945879162348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: e146f00804671714fabef816184dd774
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Center Hold BottomCap Active (res 384x64) 6x1_0: -1711704191871559743
+      Center Hold BottomCap Active (res 384x64) 6x1_1: 539536754499426454
+      Center Hold BottomCap Active (res 384x64) 6x1_2: -7074035149538343814
+      Center Hold BottomCap Active (res 384x64) 6x1_3: 4647050394326398785
+      Center Hold BottomCap Active (res 384x64) 6x1_4: -4560202554736264464
+      Center Hold BottomCap Active (res 384x64) 6x1_5: -5210731945879162348
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

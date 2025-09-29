@@ -1,0 +1,21 @@
+# Audio & Video files
+#*.wav
+*.mp4
+#*.avi
+
+# Ignored file and folders for Unity projects
+# *.meta
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/RhythmLaneGame/
+
+# ReSharper
+*.csproj
+.vs/
+.idea/
+*.sln.DotSettings
+*.userprefs
